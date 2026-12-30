@@ -1,6 +1,6 @@
 cask "gadalka" do
-  version "2.15.0"
-  sha256 "1d1130483b2480549927ec44993c16e8fe63d0775c2c5ab3299a9a87f48eba4e"
+  version "2.15.1"
+  sha256 "5d51f5998debafb0c4336bcf11313b5b91ff65d816df2066d1ae43c1e0a19722"
 
   url "https://github.com/Smolgrad/gadalka-desktop/releases/download/v#{version}/Gadalka-#{version}-macOS.dmg",
       verified: "github.com/Smolgrad/gadalka-desktop/"
